@@ -1,6 +1,6 @@
 Documents to contain day wise learning outcomes required witht this project
-# day 1 ---> basic setups and folder structure
-# Backend Architecture
+# Day 1 ---> basic setups and folder structure
+## Backend Architecture
 
 routes/ or routers/
 - Contains API endpoints
@@ -71,3 +71,47 @@ Windows:
 
 Deactivate:
 deactivate
+
+## React Hook Import Error
+
+Error:
+useState is not defined
+
+Cause:
+Hook not imported from React
+
+Fix:
+import { useState, useEffect } from "react";
+
+## Debugging
+
+React console errors usually show:
+- filename
+- line number
+- error type
+
+
+# Day 3
+
+## Architecture
+ ## React(user clicks button)                                                                          
+   ↓
+Axios
+   ↓
+Browser sends HTTP request
+   ↓
+FastAPI receives request
+   ↓
+FastAPI processes request
+   ↓
+FastAPI returns response
+   ↓
+Browser receives response
+   ↓
+Axios resolves Promise
+   ↓
+await continues execution
+   ↓
+setState(...)
+   ↓
+React re-renders

@@ -24,3 +24,11 @@ def dashboard():
         "focus_Score": 86,
         "current_mode" : "Deep Focus"
     }
+
+@app.get("/profile")
+def profile():
+    return {
+        "username": "Sam",
+        "course" : "CSE",
+        "project" : "Focus App"
+    }
